@@ -28,3 +28,6 @@ An off-the-shelf **STM32 microcontroller development board** served as the main 
 
 ## Schematics, Layout & Proof
 <!-- Drag and drop your KiCad schematic, PCB layout, or 3D viewer screenshots below this line -->
+<img width="1470" height="956" alt="sc3" src="https://github.com/user-attachments/assets/a029dd59-73a4-41bd-9bd3-b6d25024fc86" />
+
+<img width="1470" height="956" alt="sc4" src="https://github.com/user-attachments/assets/1f6d8ed4-9758-4d36-82d4-2c7c579e79f9" />
